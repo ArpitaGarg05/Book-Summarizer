@@ -1,5 +1,5 @@
 #!/bin/sh
-'''exec' "/Users/arpitagarg/MASAI practice/OpenAI-Book-Summarizer/venv/bin/python3.9" "$0" "$@"
+'''exec' "/Users/arpitagarg/MASAI practice/OpenAI-Book-Summarizer/venv/bin/python" "$0" "$@"
 ' '''
 # -*- coding: utf-8 -*-
 import re
